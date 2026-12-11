@@ -28,6 +28,10 @@ What are the risks of deploying this change?
 
 How will we know this change breaks when it does?
 
+### Vulnerabilities 
+
+If you are introducing new packages, have vulnerabilities been audited? If you'd like to run an audit or audit fix and test - feel free!
+
 ### Related Issue
 
 https://github.com/FoundrySpatial/REPO/issues/#
